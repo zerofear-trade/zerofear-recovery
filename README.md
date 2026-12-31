@@ -1,7 +1,8 @@
 # ZeroFear vault recovery
 
-A backup page for owners of [ZeroFear](https://www.zerofear.trade) vaults. It closes a vault and takes the money out
-without ZeroFear's website, keeper or servers. The page talks only to Solana and to your wallet.
+A backup page for owners of vaults on [ZeroFear](https://www.zerofear.trade), or Zero Fear Trade, an automated trading app
+on Solana. It closes a vault and takes the money out without ZeroFear's website, keeper or servers. The page talks only to
+Solana and to your wallet.
 
 Use it when the ZeroFear app is not available. While the app works, close your vault there.
 
