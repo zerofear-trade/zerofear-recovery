@@ -4,6 +4,8 @@ A backup page for owners of vaults on [ZeroFear](https://www.zerofear.trade), or
 on Solana. It closes a vault and takes the money out without ZeroFear's website, keeper or servers. The page talks only to
 Solana and to your wallet.
 
+**Open it at [zerofear-recovery.vercel.app](https://zerofear-recovery.vercel.app)**, or [run your own copy](#run-your-own-copy).
+
 Use it when the ZeroFear app is not available. While the app works, close your vault there.
 
 ## How to use it
